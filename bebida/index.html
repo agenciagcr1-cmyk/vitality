@@ -1,1 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Receita Caseira — Dores e Articulações</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
 
+    body {
+      background-color: #ffffff;
+      color: #111111;
+      display: flex;
+      justify-content: center;
+      padding: 20px 16px 36px 16px;
+    }
+
+    .page-container {
+      width: 100%;
+      max-width: 460px;
+      text-align: center;
+    }
+
+    .headline {
+      font-size: 25px;
+      line-height: 1.22;
+      font-weight: 800;
+      color: #0b0b0b;
+      margin-bottom: 16px;
+      letter-spacing: -0.2px;
+    }
+
+    .headline .badge {
+      background-color: #000000;
+      color: #ffffff;
+      padding: 1px 6px;
+      border-radius: 2px;
+      font-weight: 900;
+      display: inline-block;
+    }
+
+    .headline .green {
+      color: #16a34a;
+    }
+
+    .subheadline {
+      font-size: 16px;
+      line-height: 1.45;
+      color: #222222;
+      margin-bottom: 18px;
+      font-weight: 400;
+    }
+
+    .media-box {
+      width: 100%;
+      border: 3px solid #16a34a;
+      border-radius: 14px;
+      overflow: hidden;
+      background-color: #000000;
+      margin-bottom: 18px;
+    }
+
+    .media-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .bullets {
+      list-style: disc;
+      text-align: left;
+      padding-left: 24px;
+      margin: 0 auto 22px auto;
+      max-width: 340px;
+      color: #16a34a;
+      font-size: 17px;
+      line-height: 1.55;
+      font-weight: 700;
+    }
+
+    .cta-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 18px 20px;
+      background-color: #22b14c;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      border-radius: 12px;
+      box-shadow: 0 5px 0 #148536;
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #1da344;
+    }
+
+    .cta-button:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #148536;
+    }
+  </style>
+</head>
+<body>
+  <main class="page-container">
+    <h1 class="headline">
+      <span class="badge">URGENTE:</span> Médico Ensina Receita Caseira
+      <span class="green">que Elimina as Dores do Corpo em 24 horas</span> e Restaura as Articulações em 9 dias,
+      <span class="green">Eliminando a Inflamação Causada por Parasitas!</span>
+    </h1>
+
+    <p class="subheadline">
+      Dores no corpo não são “coisa da idade”. Médico desmente as farmácias e ensina uma receita simples que elimina as dores em 24 horas e está fazendo pessoas com mais de 60 anos voltarem a correr, agachar, subir escadas e dormir melhor em apenas 9 dias.
+    </p>
+
+    <div class="media-box">
+      <img src="foto.bebida.png" alt="Receita caseira em garrafa de vidro" />
+    </div>
+
+    <ul class="bullets">
+      <li>Teste de Parasitas</li>
+      <li>Resultado Instantâneo</li>
+      <li>Receita Completa</li>
+      <li>Enviamos no Seu WhatsApp</li>
+    </ul>
+
+    <a id="cta-link" class="cta-button" href="https://vitalityalways.com/receita">
+      QUERO APRENDER TAMBÉM !
+    </a>
+  </main>
+
+  <script>
+    (function () {
+      var cta = document.getElementById("cta-link");
+      if (cta && window.location.search) {
+        var sep = cta.href.indexOf("?") === -1 ? "?" : "&";
+        cta.href = cta.href + sep + window.location.search.slice(1);
+      }
+    })();
+  </script>
+</body>
+</html>
