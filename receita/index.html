@@ -1,1 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morfina Caseira</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
 
+    body {
+      background-color: #e6f0f0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 16px 10px;
+    }
+
+    .post-card {
+      background-color: #ffffff;
+      width: 100%;
+      max-width: 440px;
+      border-radius: 8px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+      padding: 16px 16px 18px 16px;
+      color: #050505;
+    }
+
+    /* Cabeçalho do Post */
+    .post-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .profile-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .profile-pic {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      background-color: #2e67f8;
+    }
+
+    .profile-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+
+    .profile-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: #050505;
+    }
+
+    .post-date {
+      font-size: 13px;
+      color: #65676b;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 2px;
+    }
+
+    .globe-icon {
+      width: 13px;
+      height: 13px;
+      fill: #65676b;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #65676b;
+    }
+
+    .header-actions svg {
+      width: 20px;
+      height: 20px;
+      fill: #65676b;
+    }
+
+    /* Texto (Copy) - pode editar ou deixar vazio se quiser */
+    .post-text {
+      font-size: 15px;
+      line-height: 1.38;
+      color: #050505;
+      margin-bottom: 12px;
+    }
+
+    /* Container do Vídeo VTurb */
+    .video-container {
+      width: 100%;
+      margin: 0 auto 12px auto;
+      background-color: #000000;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    /* Barra de Reações / Engajamento */
+    .engagement-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 2px 10px 2px;
+      border-bottom: 1px solid #ced0d4;
+      color: #65676b;
+      font-size: 14px;
+    }
+
+    .engagement-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .stat-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .stat-item svg {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: #65676b;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .reactions-img {
+      height: 22px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="post-card">
+    <!-- Cabeçalho -->
+    <div class="post-header">
+      <div class="profile-info">
+        <img src="foto.bebida.png" alt="Morfina Caseira" class="profile-pic" />
+        <div class="profile-meta">
+          <span class="profile-name">Morfina Caseira</span>
+          <span class="post-date">
+            19 de Dez ·
+            <svg class="globe-icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm5.92 7.25h-2.16a13.2 13.2 0 0 0-1.1-4.63A6.51 6.51 0 0 1 13.92 7.25zM8 14.5c-.97 0-2.06-2.12-2.29-5.75h4.58C10.06 12.38 8.97 14.5 8 14.5zm-2.29-7.25C5.94 3.62 7.03 1.5 8 1.5s2.06 2.12 2.29 5.75H5.71zM5.34 2.62a13.2 13.2 0 0 0-1.1 4.63H2.08a6.51 6.51 0 0 1 3.26-4.63zM2.08 8.75h2.16a13.2 13.2 0 0 0 1.1 4.63 6.51 6.51 0 0 1-3.26-4.63zm8.58 4.63a13.2 13.2 0 0 0 1.1-4.63h2.16a6.51 6.51 0 0 1-3.26 4.63z"/>
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="header-actions" aria-hidden="true">
+        <!-- Três pontinhos -->
+        <svg viewBox="0 0 24 24">
+          <circle cx="5" cy="12" r="2"></circle>
+          <circle cx="12" cy="12" r="2"></circle>
+          <circle cx="19" cy="12" r="2"></circle>
+        </svg>
+        <!-- X de fechar -->
+        <svg viewBox="0 0 24 24">
+          <path d="M18.3 5.71a1 1 0 0 0-1.41 0L12 10.59 7.11 5.7A1 1 0 0 0 5.7 7.11L10.59 12 5.7 16.89a1 1 0 1 0 1.41 1.41L12 13.41l4.89 4.89a1 1 0 0 0 1.41-1.41L13.41 12l4.89-4.89a1 1 0 0 0 0-1.4z"></path>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Texto acima do vídeo (substitua pela sua copy ou apague a tag <p> se não for usar) -->
+    <p class="post-text">
+      Assista ao vídeo abaixo antes que saia do ar.
+    </p>
+
+    <!-- Player VTurb -->
+    <div class="video-container">
+      <vturb-smartplayer id="vid-6a70a2623cb9b9a688728bbf" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;">
+        <div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 178.21782178217822% 0 0; z-index: 0; background-color: black;"></div>
+      </vturb-smartplayer>
+      <script type="text/javascript">
+        var s = document.createElement("script");
+        s.src = "https://scripts.converteai.net/0edb2b52-aeee-496e-955f-7adae35096c3/players/6a70a2623cb9b9a688728bbf/v4/player.js",
+        s.async = !0,
+        document.head.appendChild(s);
+      </script>
+    </div>
+
+    <!-- Barra de curtidas, comentários e compartilhamentos -->
+    <div class="engagement-bar">
+      <div class="engagement-left">
+        <div class="stat-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+          </svg>
+          <span>9.6K</span>
+        </div>
+
+        <div class="stat-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>1K</span>
+        </div>
+
+        <div class="stat-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 5l6 6-6 6"></path>
+            <path d="M21 11H9a6 6 0 0 0-6 6v2"></path>
+          </svg>
+          <span>432</span>
+        </div>
+      </div>
+
+      <img src="logo_facecurtida.jpg" alt="Reações" class="reactions-img" />
+    </div>
+  </div>
+
+</body>
+</html>
