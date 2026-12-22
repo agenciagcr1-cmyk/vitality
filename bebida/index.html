@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Os 7 Améns da Madrugada</title>
 
-  <!-- === CÓDIGO DO FACEBOOK PIXEL === -->
   <script>
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init','1152683020117490');
@@ -17,12 +16,7 @@
   </noscript>
 
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       background: #0b0d10;
       min-height: 100vh;
@@ -31,7 +25,6 @@
       align-items: center;
       padding: 12px;
     }
-
     .thumb-link {
       position: relative;
       display: block;
@@ -40,55 +33,34 @@
       border-radius: 12px;
       overflow: hidden;
       text-decoration: none;
-      -webkit-tap-highlight-color: transparent;
     }
-
     .thumb-link img {
       width: 100%;
       height: auto;
       display: block;
     }
-
-    /* Botão de play invisível/sobreposto apenas para o pulso leve */
     .play-pulse {
       position: absolute;
       left: 50%;
       top: 50%;
       width: 96px;
-      height: 96px;
-      margin-left: -48px;
-      margin-top: -48px;
+      aspect-ratio: 1 / 1;
       border-radius: 50%;
       border: 2px solid rgba(255, 240, 190, 0.85);
       box-shadow: 0 0 0 0 rgba(255, 224, 130, 0.55);
       animation: pulsePlay 1.8s ease-out infinite;
       pointer-events: none;
     }
-
     @keyframes pulsePlay {
-      0% {
-        transform: scale(0.96);
-        box-shadow: 0 0 0 0 rgba(255, 224, 130, 0.55);
-      }
-      70% {
-        transform: scale(1.12);
-        box-shadow: 0 0 0 22px rgba(255, 224, 130, 0);
-      }
-      100% {
-        transform: scale(0.96);
-        box-shadow: 0 0 0 0 rgba(255, 224, 130, 0);
-      }
+      0% { transform: translate(-50%, -50%) scale(0.96); box-shadow: 0 0 0 0 rgba(255, 224, 130, 0.55); }
+      70% { transform: translate(-50%, -50%) scale(1.12); box-shadow: 0 0 0 22px rgba(255, 224, 130, 0); }
+      100% { transform: translate(-50%, -50%) scale(0.96); box-shadow: 0 0 0 0 rgba(255, 224, 130, 0); }
     }
   </style>
 </head>
 <body>
-  <a
-    href="/receita"
-    class="thumb-link"
-    aria-label="Ouça agora a oração completa do Pai Nosso"
-    onclick="if(window.fbq){fbq('trackCustom','ClickThumbPlay');}"
-  >
-    <img src="thumb-oracao.jpg" alt="Ouça agora a oração completa do Pai Nosso" />
+  <a href="/receita" class="thumb-link" onclick="if(window.fbq){fbq('trackCustom','ClickThumbPlay');}">
+    <img src="./thumb-oracao.jpg" alt="Ouça agora a oração completa do Pai Nosso" />
     <span class="play-pulse" aria-hidden="true"></span>
   </a>
 </body>
