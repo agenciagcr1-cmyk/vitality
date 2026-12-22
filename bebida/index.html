@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Os 7 Améns da Madrugada — Ouvir Agora</title>
+  <title>Os 7 Améns da Madrugada</title>
 
   <!-- === CÓDIGO DO FACEBOOK PIXEL === -->
   <script>
@@ -21,156 +21,75 @@
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
     body {
-      background: #f4f1ea;
-      color: #18181b;
+      background: #0b0d10;
       min-height: 100vh;
       display: flex;
       justify-content: center;
-      padding: 20px 14px 48px;
-    }
-
-    .presell-wrap {
-      width: 100%;
-      max-width: 440px;
-      background: #ffffff;
-      border: 1px solid #e4e4e7;
-      border-radius: 12px;
-      padding: 22px 18px 28px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
-    }
-
-    .kicker {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #7c5821;
-      margin-bottom: 10px;
-    }
-
-    h1 {
-      font-size: 24px;
-      line-height: 1.22;
-      font-weight: 800;
-      color: #111113;
-      margin-bottom: 12px;
-    }
-
-    .lead {
-      font-size: 15px;
-      line-height: 1.5;
-      color: #3f3f46;
-      margin-bottom: 16px;
-    }
-
-    .audio-cover {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      border-radius: 10px;
-      display: block;
-      margin-bottom: 16px;
-      background: #18181b;
-    }
-
-    .body-copy p {
-      font-size: 15px;
-      line-height: 1.55;
-      color: #27272a;
-      margin-bottom: 12px;
-    }
-
-    .cta-box {
-      margin-top: 20px;
-      margin-bottom: 24px;
-    }
-
-    .cta-btn {
-      display: flex;
       align-items: center;
-      justify-content: center;
+      padding: 12px;
+    }
+
+    .thumb-link {
+      position: relative;
+      display: block;
       width: 100%;
-      padding: 18px 20px;
-      border-radius: 10px;
-      background: #15803d;
-      color: #ffffff;
-      font-size: 17px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
+      max-width: 430px;
+      border-radius: 12px;
+      overflow: hidden;
       text-decoration: none;
-      box-shadow: 0 10px 20px rgba(21, 128, 61, 0.28);
-      animation: ctaPulseFast 1.25s ease-in-out infinite;
+      -webkit-tap-highlight-color: transparent;
     }
 
-    @keyframes ctaPulseFast {
-      0%, 100% {
-        transform: scale(1);
-        box-shadow: 0 10px 20px rgba(21, 128, 61, 0.28);
+    .thumb-link img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Botão de play invisível/sobreposto apenas para o pulso leve */
+    .play-pulse {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 96px;
+      height: 96px;
+      margin-left: -48px;
+      margin-top: -48px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 240, 190, 0.85);
+      box-shadow: 0 0 0 0 rgba(255, 224, 130, 0.55);
+      animation: pulsePlay 1.8s ease-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes pulsePlay {
+      0% {
+        transform: scale(0.96);
+        box-shadow: 0 0 0 0 rgba(255, 224, 130, 0.55);
       }
-      50% {
-        transform: scale(1.035);
-        box-shadow: 0 14px 28px rgba(21, 128, 61, 0.42);
+      70% {
+        transform: scale(1.12);
+        box-shadow: 0 0 0 22px rgba(255, 224, 130, 0);
       }
-    }
-
-    .micro-note {
-      margin-top: 10px;
-      text-align: center;
-      font-size: 12px;
-      color: #52525b;
-    }
-
-    .footer-links {
-      border-top: 1px solid #e4e4e7;
-      padding-top: 14px;
-      display: flex;
-      justify-content: center;
-      gap: 16px;
-      font-size: 12px;
-      color: #71717a;
-    }
-
-    .footer-links a {
-      color: inherit;
-      text-decoration: none;
+      100% {
+        transform: scale(0.96);
+        box-shadow: 0 0 0 0 rgba(255, 224, 130, 0);
+      }
     }
   </style>
 </head>
 <body>
-  <main class="presell-wrap">
-    <div class="kicker">Registro de madrugada · Áudio</div>
-    <h1>O que muda quando você escuta o Pai Nosso antes de os 7 Améns se fecharem?</h1>
-    <p class="lead">
-      Muita gente deita exausta, mas a cabeça não desliga. Há um trecho específico dessa gravação que vem sendo reproduzido em silêncio por quem precisa de descanso real antes do amanhecer.
-    </p>
-
-    <img src="imagesoracao.png" alt="Capa do áudio Os 7 Améns da Madrugada" class="audio-cover" />
-
-    <div class="body-copy">
-      <p>
-        Não é palestra nem sermão longo: é uma sequência curta para acompanhar em voz baixa ou de fone.
-      </p>
-      <p>
-        Quem ouve até o fim costuma relatar o mesmo ponto: a sensação de encerrar o peso do dia antes de dormir.
-      </p>
-      <p>
-        A gravação completa ficou disponível na próxima página — toque abaixo para abrir o áudio.
-      </p>
-    </div>
-
-    <div class="cta-box">
-      <a href="/receita" class="cta-btn" onclick="if(window.fbq){fbq('trackCustom','ClickOuvirAgora');}">OUVIR AGORA</a>
-      <div class="micro-note">Áudio liberado · Recomendado usar fone de ouvido</div>
-    </div>
-
-    <footer class="footer-links">
-      <a href="#privacidade">Privacidade</a>
-      <a href="#termos">Termos</a>
-    </footer>
-  </main>
+  <a
+    href="/receita"
+    class="thumb-link"
+    aria-label="Ouça agora a oração completa do Pai Nosso"
+    onclick="if(window.fbq){fbq('trackCustom','ClickThumbPlay');}"
+  >
+    <img src="thumb-oracao.jpg" alt="Ouça agora a oração completa do Pai Nosso" />
+    <span class="play-pulse" aria-hidden="true"></span>
+  </a>
 </body>
 </html>
