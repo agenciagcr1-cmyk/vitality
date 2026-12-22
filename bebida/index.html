@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Receita Caseira — Dores e Articulações</title>
+  <title>Os 7 Améns da Madrugada — Ouvir Agora</title>
 
   <!-- === CÓDIGO DO FACEBOOK PIXEL === -->
   <script>
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init','29828515106779002');
+  fbq('init','1152683020117490');
   fbq('track','PageView');
   </script>
   <noscript>
   <img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=29828515106779002&ev=PageView&noscript=1"/>
+  src="https://www.facebook.com/tr?id=1152683020117490&ev=PageView&noscript=1"/>
   </noscript>
 
   <style>
@@ -25,217 +25,152 @@
     }
 
     body {
-      background-color: #ffffff;
-      color: #111111;
+      background: #f4f1ea;
+      color: #18181b;
+      min-height: 100vh;
       display: flex;
       justify-content: center;
-      padding: 20px 16px calc(72px + env(safe-area-inset-bottom)) 16px;
+      padding: 20px 14px 48px;
     }
 
-    .page-container {
+    .presell-wrap {
       width: 100%;
-      max-width: 460px;
-      text-align: center;
+      max-width: 440px;
+      background: #ffffff;
+      border: 1px solid #e4e4e7;
+      border-radius: 12px;
+      padding: 22px 18px 28px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
     }
 
-    .headline {
-      font-size: 25px;
+    .kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #7c5821;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 24px;
       line-height: 1.22;
       font-weight: 800;
-      color: #0b0b0b;
+      color: #111113;
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #3f3f46;
       margin-bottom: 16px;
-      letter-spacing: -0.2px;
     }
 
-    .headline .badge {
-      background-color: #000000;
-      color: #ffffff;
-      padding: 1px 6px;
-      border-radius: 2px;
-      font-weight: 900;
-      display: inline-block;
-    }
-
-    .headline .green {
-      color: #16a34a;
-    }
-
-    .subheadline {
-      font-size: 16px;
-      line-height: 1.45;
-      color: #222222;
-      margin-bottom: 18px;
-      font-weight: 400;
-    }
-
-    .media-box {
+    .audio-cover {
       width: 100%;
-      border: 3px solid #16a34a;
-      border-radius: 14px;
-      overflow: hidden;
-      background-color: #000000;
-      margin-bottom: 18px;
-    }
-
-    .media-box img {
-      display: block;
-      width: 100%;
-      height: auto;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
+      border-radius: 10px;
+      display: block;
+      margin-bottom: 16px;
+      background: #18181b;
     }
 
-    .bullets {
-      list-style: disc;
-      text-align: left;
-      padding-left: 24px;
-      margin: 0 auto 22px auto;
-      max-width: 340px;
-      color: #16a34a;
-      font-size: 17px;
+    .body-copy p {
+      font-size: 15px;
       line-height: 1.55;
-      font-weight: 700;
+      color: #27272a;
+      margin-bottom: 12px;
     }
 
-    .cta-button {
-      position: relative;
-      overflow: hidden;
+    .cta-box {
+      margin-top: 20px;
+      margin-bottom: 24px;
+    }
+
+    .cta-btn {
       display: flex;
       align-items: center;
       justify-content: center;
       width: 100%;
       padding: 18px 20px;
-      background-color: #22b14c;
+      border-radius: 10px;
+      background: #15803d;
       color: #ffffff;
-      text-decoration: none;
       font-size: 17px;
       font-weight: 800;
-      letter-spacing: 0.4px;
-      border-radius: 12px;
-      box-shadow: 0 5px 0 #148536, 0 0 0 0 rgba(34, 177, 76, 0);
-      animation: cta-nudge 2.2s ease-in-out infinite;
-      transition: transform 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      box-shadow: 0 10px 20px rgba(21, 128, 61, 0.28);
+      animation: ctaPulseFast 1.25s ease-in-out infinite;
     }
 
-    /* Feixe de luz mais forte e rápido */
-    .cta-button::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: -130%;
-      width: 75%;
-      height: 100%;
-      background: linear-gradient(
-        112deg,
-        transparent 0%,
-        rgba(255, 255, 255, 0.18) 32%,
-        rgba(255, 255, 255, 0.72) 50%,
-        rgba(255, 255, 255, 0.18) 68%,
-        transparent 100%
-      );
-      animation: cta-sweep 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-      pointer-events: none;
-    }
-
-    @keyframes cta-sweep {
-      0% {
-        left: -130%;
+    @keyframes ctaPulseFast {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 10px 20px rgba(21, 128, 61, 0.28);
       }
-      55% {
-        left: 145%;
-      }
-      100% {
-        left: 145%;
+      50% {
+        transform: scale(1.035);
+        box-shadow: 0 14px 28px rgba(21, 128, 61, 0.42);
       }
     }
 
-    /* Micro-balanço impulsivo logo após o brilho (sem inflar/pulsar) */
-    @keyframes cta-nudge {
-      0%, 58%, 100% {
-        transform: translateX(0) rotate(0deg);
-        box-shadow: 0 5px 0 #148536, 0 0 0 0 rgba(34, 177, 76, 0);
-      }
-      65% {
-        transform: translateX(-3px) rotate(-0.8deg);
-        box-shadow: 0 5px 0 #148536, 0 0 18px rgba(34, 177, 76, 0.55);
-      }
-      72% {
-        transform: translateX(3px) rotate(0.8deg);
-        box-shadow: 0 5px 0 #148536, 0 0 22px rgba(34, 177, 76, 0.65);
-      }
-      79% {
-        transform: translateX(-2px) rotate(-0.4deg);
-      }
-      86% {
-        transform: translateX(0) rotate(0deg);
-      }
+    .micro-note {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 12px;
+      color: #52525b;
     }
 
-    .cta-button:hover {
-      background-color: #1da344;
-      transform: translateY(-2px);
-      box-shadow: 0 7px 0 #148536, 0 0 18px rgba(34, 177, 76, 0.45);
+    .footer-links {
+      border-top: 1px solid #e4e4e7;
+      padding-top: 14px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      font-size: 12px;
+      color: #71717a;
     }
 
-    .cta-button:active {
-      transform: translateY(3px);
-      box-shadow: 0 2px 0 #148536;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .cta-button,
-      .cta-button::after {
-        animation: none;
-      }
-      .cta-button::after {
-        display: none;
-      }
+    .footer-links a {
+      color: inherit;
+      text-decoration: none;
     }
   </style>
 </head>
 <body>
-  <main class="page-container">
-    <h1 class="headline">
-      <span class="badge">URGENTE:</span> Médico Ensina Receita Caseira
-      <span class="green">que Elimina as Dores do Corpo em 24 horas</span> e Restaura as Articulações em 9 dias,
-      <span class="green">Eliminando a Inflamação Causada por Parasitas!</span>
-    </h1>
-
-    <p class="subheadline">
-      Dores no corpo não são “coisa da idade”. Médico desmente as farmácias e ensina uma receita simples que elimina as dores em 24 horas e está fazendo pessoas com mais de 60 anos voltarem a correr, agachar, subir escadas e dormir melhor em apenas 9 dias.
+  <main class="presell-wrap">
+    <div class="kicker">Registro de madrugada · Áudio</div>
+    <h1>O que muda quando você escuta o Pai Nosso antes de os 7 Améns se fecharem?</h1>
+    <p class="lead">
+      Muita gente deita exausta, mas a cabeça não desliga. Há um trecho específico dessa gravação que vem sendo reproduzido em silêncio por quem precisa de descanso real antes do amanhecer.
     </p>
 
-    <div class="media-box">
-      <img src="foto.bebida.png" alt="Receita caseira em garrafa de vidro" />
+    <img src="imagesoracao.png" alt="Capa do áudio Os 7 Améns da Madrugada" class="audio-cover" />
+
+    <div class="body-copy">
+      <p>
+        Não é palestra nem sermão longo: é uma sequência curta para acompanhar em voz baixa ou de fone.
+      </p>
+      <p>
+        Quem ouve até o fim costuma relatar o mesmo ponto: a sensação de encerrar o peso do dia antes de dormir.
+      </p>
+      <p>
+        A gravação completa ficou disponível na próxima página — toque abaixo para abrir o áudio.
+      </p>
     </div>
 
-    <ul class="bullets">
-      <li>Teste de Parasitas</li>
-      <li>Resultado Instantâneo</li>
-      <li>Receita Completa</li>
-      <li>Enviamos no Seu WhatsApp</li>
-    </ul>
+    <div class="cta-box">
+      <a href="/receita" class="cta-btn" onclick="if(window.fbq){fbq('trackCustom','ClickOuvirAgora');}">OUVIR AGORA</a>
+      <div class="micro-note">Áudio liberado · Recomendado usar fone de ouvido</div>
+    </div>
 
-    <a id="cta-link" class="cta-button" href="https://vitalityalways.com/receita">
-      QUERO RECEBER A RECEITA !
-    </a>
+    <footer class="footer-links">
+      <a href="#privacidade">Privacidade</a>
+      <a href="#termos">Termos</a>
+    </footer>
   </main>
-
-  <script>
-    (function () {
-      var cta = document.getElementById("cta-link");
-      if (!cta) return;
-
-      if (window.location.search) {
-        var sep = cta.href.indexOf("?") === -1 ? "?" : "&";
-        cta.href = cta.href + sep + window.location.search.slice(1);
-      }
-
-      cta.addEventListener("click", function () {
-        if (typeof window.fbq === "function") {
-          fbq("trackCustom", "CliqueReceita");
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
