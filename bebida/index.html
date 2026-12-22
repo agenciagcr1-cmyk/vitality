@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Os 7 Améns da Madrugada</title>
 
+  <!-- === CÓDIGO DO FACEBOOK PIXEL === -->
   <script>
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init','1152683020117490');
@@ -16,52 +17,146 @@
   </noscript>
 
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-cream: #f7f4ec;
+      --ink-dark: #183635;
+      --gold: #9a742b;
+      --gold-line: #cbb179;
+      --muted: #6e6a61;
+    }
+
     body {
-      background: #0b0d10;
+      background-color: var(--bg-cream);
+      color: var(--ink-dark);
       min-height: 100vh;
       display: flex;
-      justify-content: center;
+      flex-direction: column;
+      justify-content: space-between;
       align-items: center;
-      padding: 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      padding: 28px 16px 18px;
     }
-    .thumb-link {
-      position: relative;
-      display: block;
+
+    .page-wrap {
       width: 100%;
-      max-width: 430px;
-      border-radius: 12px;
+      max-width: 680px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin: auto 0;
+    }
+
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 180px;
+      margin-bottom: 22px;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background-color: var(--gold-line);
+    }
+
+    .divider-diamond {
+      width: 6px;
+      height: 6px;
+      background-color: var(--gold);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+
+    .headline {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.15;
+      font-weight: 600;
+      color: var(--ink-dark);
+      margin-bottom: 26px;
+      max-width: 560px;
+    }
+
+    .headline .accent {
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    .video-frame {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 18px;
       overflow: hidden;
-      text-decoration: none;
+      background-color: #000000;
+      box-shadow: 0 18px 42px rgba(24, 54, 53, 0.14);
     }
-    .thumb-link img {
+
+    .footer-copy {
       width: 100%;
-      height: auto;
-      display: block;
-    }
-    .play-pulse {
-      position: absolute;
-      left: 50%;
-      top: 50%;
-      width: 96px;
-      aspect-ratio: 1 / 1;
-      border-radius: 50%;
-      border: 2px solid rgba(255, 240, 190, 0.85);
-      box-shadow: 0 0 0 0 rgba(255, 224, 130, 0.55);
-      animation: pulsePlay 1.8s ease-out infinite;
-      pointer-events: none;
-    }
-    @keyframes pulsePlay {
-      0% { transform: translate(-50%, -50%) scale(0.96); box-shadow: 0 0 0 0 rgba(255, 224, 130, 0.55); }
-      70% { transform: translate(-50%, -50%) scale(1.12); box-shadow: 0 0 0 22px rgba(255, 224, 130, 0); }
-      100% { transform: translate(-50%, -50%) scale(0.96); box-shadow: 0 0 0 0 rgba(255, 224, 130, 0); }
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      color: var(--muted);
+      padding-top: 32px;
     }
   </style>
 </head>
 <body>
-  <a href="/receita" class="thumb-link" onclick="if(window.fbq){fbq('trackCustom','ClickThumbPlay');}">
-    <img src="./thumb-oracao.jpg" alt="Ouça agora a oração completa do Pai Nosso" />
-    <span class="play-pulse" aria-hidden="true"></span>
-  </a>
+
+  <main class="page-wrap">
+    <div class="kicker">Os 7 Améns da Madrugada</div>
+    <div class="divider" aria-hidden="true">
+      <span class="divider-diamond"></span>
+    </div>
+
+    <h1 class="headline">
+      Escute o Pai Nosso<br />
+      e receba as bênçãos<br />
+      <span class="accent">que estão no seu nome.</span>
+    </h1>
+
+    <div class="video-frame">
+      <vturb-smartplayer
+        id="vid-6b29c84a438f2d3f7571eb05"
+        style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"
+      >
+        <div
+          class="vturb-player-placeholder"
+          style="position: relative; width: 100%; padding: 133.4375% 0 0; z-index: 0; background-color: black;"
+        ></div>
+      </vturb-smartplayer>
+
+      <script type="text/javascript">
+        var s = document.createElement("script");
+        s.src = "https://scripts.converteai.net/482a2a56-1e92-411c-aff6-cca0c36e21f5/players/6b29c84a438f2d3f7571eb05/v4/player.js",
+        s.async = !0,
+        document.head.appendChild(s);
+      </script>
+    </div>
+  </main>
+
+  <footer class="footer-copy">
+    Todos os direitos reservados © 2026
+  </footer>
+
 </body>
 </html>
